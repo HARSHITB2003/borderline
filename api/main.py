@@ -80,8 +80,9 @@ def about() -> dict:
     embedder = get_embedder()
     reranker = get_reranker()
     return {
-        "synthesis_model": CONFIG.synthesis_model,
-        "synthesis_configured": bool(CONFIG.anthropic_api_key),
+        "synthesis_provider": CONFIG.synthesis_provider,
+        "synthesis_model": CONFIG.synthesis_provider_model,
+        "synthesis_configured": CONFIG.synthesis_provider != "skeleton",
         "embedding_provider": embedder.mode,
         "embedding_model": embedder.model_name,
         "rerank_provider": reranker.mode,

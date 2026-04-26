@@ -20,6 +20,8 @@ EVAL_DIR = ROOT / "eval"
 @dataclass(frozen=True)
 class Config:
     anthropic_api_key: str | None
+    groq_api_key: str | None
+    groq_model: str
     openai_api_key: str | None
     cohere_api_key: str | None
 
@@ -36,6 +38,22 @@ class Config:
     embedding_model_openai: str
     embedding_model_local: str
     rerank_model: str
+
+    @property
+    def synthesis_provider(self) -> str:
+        if self.groq_api_key:
+            return "groq"
+        if self.anthropic_api_key:
+            return "anthropic"
+        return "skeleton"
+
+    @property
+    def synthesis_provider_model(self) -> str:
+        if self.synthesis_provider == "groq":
+            return self.groq_model
+        if self.synthesis_provider == "anthropic":
+            return self.synthesis_model
+        return "skeleton"
 
     @property
     def use_openai_embeddings(self) -> bool:
@@ -60,6 +78,8 @@ class Config:
 def load_config() -> Config:
     return Config(
         anthropic_api_key=os.getenv("ANTHROPIC_API_KEY") or None,
+        groq_api_key=os.getenv("GROQ_API_KEY") or None,
+        groq_model=os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile"),
         openai_api_key=os.getenv("OPENAI_API_KEY") or None,
         cohere_api_key=os.getenv("COHERE_API_KEY") or None,
         storage_backend=os.getenv("STORAGE_BACKEND", "sqlite"),

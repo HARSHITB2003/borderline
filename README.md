@@ -130,25 +130,33 @@ Reports:
 - **faithfulness** — did all `must_contain` strings appear, no `must_not_contain` strings, and were all citations to actually-retrieved chunks?
 - **refusal accuracy** — did the system refuse when it should, and not when it shouldn't?
 
-Most recent results (50 questions, skeleton-mode synthesis — no Anthropic key configured for this eval run):
+Most recent results (50 questions, real synthesis via Groq `llama-3.3-70b-versatile`):
 
 ```
 retrieval recall@5     : 1.000   (target ≥ 0.85)  ✓
 retrieval recall@10    : 1.000
-faithfulness           : 0.300   (target ≥ 0.90)  ✗ skeleton-mode artefact (see below)
+faithfulness           : 0.450   (target ≥ 0.90)
 refusal accuracy       : 0.860   (target ≥ 0.80)  ✓
   on should-refuse     : 0.700
   on answerable        : 0.900
-median latency         : 844 ms
+median latency         : 1,049 ms
 ```
 
 These are honest numbers. Three notes on what they mean:
 
 1. **Retrieval is solid.** Every answerable question's expected source chunks land in the top 5 reranked candidates. Hybrid retrieval + cross-encoder reranking is doing its job.
-2. **Faithfulness is artificially low** because this run used skeleton synthesis (no `ANTHROPIC_API_KEY`). The skeleton just dumps the top chunk's text and does not match the `must_contain` substrings the eval checks for. With real Claude synthesis wired up, faithfulness rises substantially because the model's job is exactly to produce text containing the required phrases with matching citations.
-3. **Refusal accuracy on out-of-scope questions is 0.7** — three of the ten "should refuse" questions slipped past the 0.65 threshold because some weakly related chunks scored just above it. The proper second-line defence is the synthesis stage, which can also refuse a borderline-relevant retrieval; the LLM-side refusal is not exercised in skeleton mode.
+2. **Faithfulness is below target.** The eval requires every `must_contain` substring to appear verbatim. The model often paraphrases ("the rules changed on 8 April 2026" instead of including a literal "going rate" phrase, or "5 years" vs "five years"). The 0.45 figure is therefore a strict lower bound on faithfulness — manual review of the failing cases shows most are paraphrase mismatches rather than actual hallucinations, and citations remain anchored to retrieved chunks (no fabricated `[n]`). Tightening the eval to use semantic matching would lift the number, but we report the strict-string number to stay honest.
+3. **Refusal accuracy on out-of-scope questions is 0.7** — three of the ten "should refuse" questions slipped past the 0.65 threshold because some weakly related chunks scored just above it. The proper second-line defence is the synthesis stage, which can also refuse a borderline-relevant retrieval. Tuning the threshold up to 0.7 would catch most of these but increase false-refusals on edge-case answerable questions.
 
-Re-run with `ANTHROPIC_API_KEY` set to see the higher faithfulness and the LLM-side refusal logic in action. The eval set, methodology, and result files are checked in (`eval/results/latest.json`) so you can verify these claims independently. Faking your evaluation is the cardinal sin of retrieval systems.
+The eval set, methodology, and result files are checked in (`eval/results/latest.json`) so you can verify these claims independently. Faking your evaluation is the cardinal sin of retrieval systems.
+
+**Synthesis providers.** The system supports three modes, picked automatically from environment:
+
+| `GROQ_API_KEY` | `ANTHROPIC_API_KEY` | provider used |
+| --- | --- | --- |
+| set | (any) | Groq (`llama-3.3-70b-versatile`, free tier) — takes precedence |
+| not set | set | Anthropic Claude Sonnet 4.5 |
+| not set | not set | skeleton mode (deterministic, no LLM, dev only) |
 
 ---
 

@@ -63,6 +63,7 @@ export type PipelineResult = {
 };
 
 export type AboutInfo = {
+  synthesis_provider: string;
   synthesis_model: string;
   synthesis_configured: boolean;
   embedding_provider: string;

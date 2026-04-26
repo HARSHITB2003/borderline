@@ -30,7 +30,7 @@ export function AboutLive() {
         the live index contains <strong>{stats.documents}</strong> source documents and <strong>{stats.chunks_indexed}</strong> chunks. all sources are public, authoritative, and dated. all are licensed under the open government licence or are otherwise publicly available.
       </p>
       <dl className="kv mono">
-        <div><dt>synthesis</dt><dd>{about.synthesis_model} {about.synthesis_configured ? '' : '(api key not set — running in skeleton mode)'}</dd></div>
+        <div><dt>synthesis</dt><dd>{about.synthesis_provider} · {about.synthesis_model} {about.synthesis_configured ? '' : '(api key not set — running in skeleton mode)'}</dd></div>
         <div><dt>embeddings</dt><dd>{about.embedding_provider} · {about.embedding_model}</dd></div>
         <div><dt>reranker</dt><dd>{about.rerank_provider} · {about.rerank_model}</dd></div>
         <div><dt>storage</dt><dd>{about.storage_backend}</dd></div>

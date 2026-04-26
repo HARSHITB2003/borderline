@@ -73,6 +73,33 @@ def _claude_call(system: str, user: str, model: str, api_key: str) -> tuple[str,
     return text, in_tok, out_tok
 
 
+def _groq_call(system: str, user: str, model: str, api_key: str) -> tuple[str, int, int]:
+    """Groq uses the OpenAI-compatible chat completions API."""
+    import httpx
+    resp = httpx.post(
+        "https://api.groq.com/openai/v1/chat/completions",
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+        },
+        json={
+            "model": model,
+            "max_tokens": 1024,
+            "temperature": 0.2,
+            "messages": [
+                {"role": "system", "content": system},
+                {"role": "user", "content": user},
+            ],
+        },
+        timeout=60.0,
+    )
+    resp.raise_for_status()
+    data = resp.json()
+    text = data["choices"][0]["message"]["content"].strip()
+    usage = data.get("usage", {})
+    return text, int(usage.get("prompt_tokens", 0)), int(usage.get("completion_tokens", 0))
+
+
 def _stub_answer(question: str, chunks: list[RetrievedChunk]) -> str:
     """When ANTHROPIC_API_KEY is not set, generate a deterministic skeleton so dev still works."""
     if not chunks:
@@ -109,18 +136,31 @@ def synthesise(
         )
 
     notes: list[str] = []
-    if config.anthropic_api_key:
+    provider = config.synthesis_provider
+    model_used = config.synthesis_provider_model
+
+    if provider == "groq":
+        try:
+            answer, in_tok, out_tok = _groq_call(
+                SYNTHESIS_SYSTEM, user, config.groq_model, config.groq_api_key,
+            )
+        except Exception as e:
+            log.exception("groq synthesis failed")
+            notes.append(f"groq error, returning skeleton: {e}")
+            answer = _stub_answer(question, chunks)
+            in_tok = out_tok = 0
+    elif provider == "anthropic":
         try:
             answer, in_tok, out_tok = _claude_call(
                 SYNTHESIS_SYSTEM, user, config.synthesis_model, config.anthropic_api_key,
             )
         except Exception as e:
-            log.exception("synthesis failed")
-            notes.append(f"synthesis error, returning skeleton: {e}")
+            log.exception("anthropic synthesis failed")
+            notes.append(f"anthropic error, returning skeleton: {e}")
             answer = _stub_answer(question, chunks)
             in_tok = out_tok = 0
     else:
-        notes.append("ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev")
+        notes.append("no synthesis key set (GROQ_API_KEY or ANTHROPIC_API_KEY); returning skeleton")
         answer = _stub_answer(question, chunks)
         in_tok = out_tok = 0
 
@@ -128,7 +168,7 @@ def synthesise(
         answer=answer,
         refused=refuse,
         cited_indices=parse_citations(answer),
-        model=config.synthesis_model,
+        model=model_used,
         input_tokens=in_tok,
         output_tokens=out_tok,
         notes=notes,

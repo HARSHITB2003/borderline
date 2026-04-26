@@ -1,16 +1,16 @@
 {
-  "ran_at": 1777232349,
+  "ran_at": 1777232867,
   "summary": {
     "n_total": 50,
     "n_answerable": 40,
     "n_should_refuse": 10,
     "retrieval_recall_at_5": 1.0,
     "retrieval_recall_at_10": 1.0,
-    "faithfulness": 0.3,
+    "faithfulness": 0.45,
     "refusal_accuracy_overall": 0.86,
     "refusal_accuracy_on_should_refuse": 0.7,
     "refusal_accuracy_on_answerable": 0.9,
-    "median_latency_ms": 844
+    "median_latency_ms": 1049
   },
   "items": [
     {
@@ -21,10 +21,10 @@
       "refusal_correct": true,
       "recall_at_5": true,
       "recall_at_10": true,
-      "must_contain_pass": false,
+      "must_contain_pass": true,
       "must_not_contain_pass": true,
       "citations_in_retrieval": true,
-      "faithfulness_pass": false,
+      "faithfulness_pass": true,
       "max_rerank_score": 0.729,
       "top5_chunk_ids": [
         "hc-1691-2026-03-05::SW-14-3B",
@@ -36,11 +36,9 @@
       "expected_chunks": [
         "hc-1691-2026-03-05::SW-14-3B"
       ],
-      "elapsed_ms": 10786,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] SW 14.3B of Statement of Changes HC 1691 \u2014 paragraph SW 14.3B states: \"# SW 14.3B (in force from 8 April 2026)\n\nIn Appendix Skilled Worker, after paragraph SW 14.3, insert paragraph SW 14.3B as follo",
-      "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
-      ]
+      "elapsed_ms": 13388,
+      "answer_excerpt": "the salary requirement for a skilled worker visa from 8 april 2026 is that the salary paid to the applicant must equal or exceed the going rate for the soc code under which the applicant is sponsored, in each defined pay period [1]. the app",
+      "notes": []
     },
     {
       "id": "sw-002",
@@ -50,10 +48,10 @@
       "refusal_correct": true,
       "recall_at_5": true,
       "recall_at_10": true,
-      "must_contain_pass": false,
+      "must_contain_pass": true,
       "must_not_contain_pass": true,
       "citations_in_retrieval": true,
-      "faithfulness_pass": false,
+      "faithfulness_pass": true,
       "max_rerank_score": 0.73,
       "top5_chunk_ids": [
         "hc-1691-2026-03-05::EM-3-4",
@@ -66,11 +64,9 @@
         "hc-1691-2026-03-05::SW-14-3B",
         "hc-1691-2026-03-05::EM-3-4"
       ],
-      "elapsed_ms": 949,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 3.4 of HC 1691 Explanatory Memorandum \u2014 paragraph 3.4 (Skilled Worker salary changes) states: \"# Explanatory Memorandum paragraph 3.4 \u2014 Skilled Worker salary changes\n\nThe changes to paragra",
-      "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
-      ]
+      "elapsed_ms": 2161,
+      "answer_excerpt": "the skilled worker visa salary rules changed in april 2026 [1]. the changes, which took effect on 8 april 2026, require the salary to meet the going rate for the soc code within each defined pay period [1][3]. previously, sponsors could rel",
+      "notes": []
     },
     {
       "id": "sw-003",
@@ -80,10 +76,10 @@
       "refusal_correct": true,
       "recall_at_5": true,
       "recall_at_10": true,
-      "must_contain_pass": false,
+      "must_contain_pass": true,
       "must_not_contain_pass": true,
       "citations_in_retrieval": true,
-      "faithfulness_pass": false,
+      "faithfulness_pass": true,
       "max_rerank_score": 0.687,
       "top5_chunk_ids": [
         "hc-1691-2026-03-05::SW-14-3B",
@@ -96,11 +92,9 @@
         "appendix-skilled-worker-sw-14-2",
         "hc-1691-2026-03-05::SW-14-3B"
       ],
-      "elapsed_ms": 811,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] SW 14.3B of Statement of Changes HC 1691 \u2014 paragraph SW 14.3B states: \"# SW 14.3B (in force from 8 April 2026)\n\nIn Appendix Skilled Worker, after paragraph SW 14.3, insert paragraph SW 14.3B as follo",
-      "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
-      ]
+      "elapsed_ms": 2145,
+      "answer_excerpt": "since the application was made on 5 april 2026, which is before 8 april 2026, the rules in force on 7 april 2026 apply [1]. according to paragraph sw 14.2, the salary requirement for sponsored skilled workers may be assessed by reference to",
+      "notes": []
     },
     {
       "id": "sw-004",
@@ -125,11 +119,9 @@
       "expected_chunks": [
         "hc-1691-2026-03-05::VB-AF"
       ],
-      "elapsed_ms": 1116,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] VB AF of HC 1691 \u2014 visa brake nationality restriction (Afghanistan) states: \"# Visa brake \u2014 nationals of Afghanistan\n\nWith effect from 26 March 2026, nationals of Afghanistan may not apply for entry ",
-      "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
-      ]
+      "elapsed_ms": 2155,
+      "answer_excerpt": "an afghan national may not apply for entry clearance as a skilled worker after 26 march 2026 [1]. this restriction is imposed under the visa brake mechanism in section 3 of the immigration act 1971, due to the level of asylum claims made by",
+      "notes": []
     },
     {
       "id": "sw-005",
@@ -155,10 +147,10 @@
         "hc-590-2024::SW-threshold",
         "appendix-skilled-worker::SW-14-1"
       ],
-      "elapsed_ms": 943,
+      "elapsed_ms": 1070,
       "answer_excerpt": "[anthropic key not set; skeleton answer] SW threshold of Statement of Changes HC 590 \u2014 Skilled Worker general salary threshold (2024) states: \"# HC 590 \u2014 increase in Skilled Worker general salary threshold\n\nWith effect from 4 April 2024, th",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -185,10 +177,10 @@
         "appendix-skilled-worker::SW-3-1",
         "hc-590-2024::SW-threshold"
       ],
-      "elapsed_ms": 1206,
+      "elapsed_ms": 1011,
       "answer_excerpt": "[anthropic key not set; skeleton answer] SW threshold of Statement of Changes HC 590 \u2014 Skilled Worker general salary threshold (2024) states: \"# HC 590 \u2014 increase in Skilled Worker general salary threshold\n\nWith effect from 4 April 2024, th",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -214,10 +206,10 @@
       "expected_chunks": [
         "appendix-skilled-worker::SW-4-2"
       ],
-      "elapsed_ms": 1300,
+      "elapsed_ms": 1070,
       "answer_excerpt": "[anthropic key not set; skeleton answer] SW 4.2 of Appendix Skilled Worker \u2014 paragraph SW 4.2 (going rate) states: \"# SW 4.2 \u2014 going rate for the SOC code\n\nThe applicant's salary must equal or exceed the going rate for the occupation in whi",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -228,10 +220,10 @@
       "refusal_correct": true,
       "recall_at_5": true,
       "recall_at_10": true,
-      "must_contain_pass": false,
+      "must_contain_pass": true,
       "must_not_contain_pass": true,
       "citations_in_retrieval": true,
-      "faithfulness_pass": false,
+      "faithfulness_pass": true,
       "max_rerank_score": 0.702,
       "top5_chunk_ids": [
         "appendix-long-residence::LR-1-1",
@@ -243,11 +235,9 @@
       "expected_chunks": [
         "appendix-skilled-worker::SW-22-1"
       ],
-      "elapsed_ms": 819,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] LR 1.1 of Appendix Long Residence \u2014 paragraph LR 1.1 (10-year long residence) states: \"# LR 1.1 \u2014 qualification for indefinite leave on the basis of long residence\n\nThe applicant must have spent a co",
-      "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
-      ]
+      "elapsed_ms": 2022,
+      "answer_excerpt": "to qualify for indefinite leave to remain (ilr) on the skilled worker route, an applicant must have completed a continuous qualifying period of five years' residence in the united kingdom with permission as a skilled worker, as a tier 2 (ge",
+      "notes": []
     },
     {
       "id": "sw-009",
@@ -272,10 +262,10 @@
       "expected_chunks": [
         "caseworker-guidance-skilled-worker::genuineness"
       ],
-      "elapsed_ms": 937,
+      "elapsed_ms": 1452,
       "answer_excerpt": "[anthropic key not set; skeleton answer] genuineness of Skilled Worker caseworker guidance \u2014 genuineness assessment states: \"# Skilled Worker \u2014 genuineness of vacancy\n\nWhen considering whether a Certificate of Sponsorship reflects a genuine",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -301,10 +291,10 @@
       "expected_chunks": [
         "appendix-skilled-worker::SW-1-1"
       ],
-      "elapsed_ms": 1274,
+      "elapsed_ms": 1024,
       "answer_excerpt": "[anthropic key not set; skeleton answer] SW 1.1 of Appendix Skilled Worker \u2014 paragraph SW 1.1 (purpose) states: \"# SW 1.1 \u2014 purpose of the Skilled Worker route\n\nThe Skilled Worker route is for a person who has been offered a skilled job in ",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -331,11 +321,11 @@
         "appendix-graduate::GR-5-1",
         "appendix-graduate::GR-5-1A"
       ],
-      "elapsed_ms": 831,
+      "elapsed_ms": 1055,
       "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
       "notes": [
         "top reranker score 0.53 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -361,10 +351,10 @@
       "expected_chunks": [
         "appendix-graduate::GR-5-1"
       ],
-      "elapsed_ms": 1070,
+      "elapsed_ms": 1056,
       "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -391,11 +381,11 @@
         "appendix-graduate::GR-5-1A",
         "white-paper-may-2025::graduate"
       ],
-      "elapsed_ms": 1155,
+      "elapsed_ms": 1036,
       "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
       "notes": [
         "top reranker score 0.576 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -421,11 +411,11 @@
       "expected_chunks": [
         "appendix-graduate::GR-7-1"
       ],
-      "elapsed_ms": 1008,
+      "elapsed_ms": 971,
       "answer_excerpt": "[anthropic key not set; skeleton answer] GR 7.1 of Appendix Graduate \u2014 paragraph GR 7.1 (conditions of permission) states: \"# GR 7.1 \u2014 conditions of permission on the Graduate route\n\nA person on the Graduate route may take any employment, i",
       "notes": [
         "top reranker score 0.512 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -451,10 +441,10 @@
       "expected_chunks": [
         "appendix-graduate::GR-2-1"
       ],
-      "elapsed_ms": 1160,
+      "elapsed_ms": 1112,
       "answer_excerpt": "[anthropic key not set; skeleton answer] GR 2.1 of Appendix Graduate \u2014 paragraph GR 2.1 (eligibility, completion of course) states: \"# GR 2.1 \u2014 eligibility on the Graduate route\n\nThe applicant must, on the date of application, have current ",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -481,11 +471,11 @@
         "appendix-graduate::GR-5-1",
         "appendix-graduate::GR-7-1"
       ],
-      "elapsed_ms": 890,
+      "elapsed_ms": 1271,
       "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
       "notes": [
         "top reranker score 0.581 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -511,10 +501,10 @@
       "expected_chunks": [
         "appendix-student::ST-9-1"
       ],
-      "elapsed_ms": 845,
+      "elapsed_ms": 1341,
       "answer_excerpt": "[anthropic key not set; skeleton answer] ST 9.1 of Appendix Student \u2014 paragraph ST 9.1 (financial requirement) states: \"# ST 9.1 \u2014 financial requirement for the Student route\n\nThe applicant must show that they have funds to pay the course f",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -540,11 +530,9 @@
       "expected_chunks": [
         "appendix-student::ST-22-1"
       ],
-      "elapsed_ms": 838,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] ST 22.1 of Appendix Student \u2014 paragraph ST 22.1 (dependants restriction) states: \"# ST 22.1 \u2014 dependants of Student route applicants\n\nA dependant partner or dependant child may only apply for permiss",
-      "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
-      ]
+      "elapsed_ms": 1805,
+      "answer_excerpt": "**introduction to dependant rules**\nas a student on a taught master's course, the rules regarding bringing a partner as a dependant are outlined in [1]. according to this, a dependant partner or dependant child may only apply for permission",
+      "notes": []
     },
     {
       "id": "st-003",
@@ -569,10 +557,10 @@
       "expected_chunks": [
         "appendix-student::ST-9-1"
       ],
-      "elapsed_ms": 944,
+      "elapsed_ms": 1015,
       "answer_excerpt": "[anthropic key not set; skeleton answer] ST 9.1 of Appendix Student \u2014 paragraph ST 9.1 (financial requirement) states: \"# ST 9.1 \u2014 financial requirement for the Student route\n\nThe applicant must show that they have funds to pay the course f",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -598,10 +586,10 @@
       "expected_chunks": [
         "appendix-innovator-founder::IF-3-1"
       ],
-      "elapsed_ms": 1049,
+      "elapsed_ms": 1077,
       "answer_excerpt": "[anthropic key not set; skeleton answer] IF 3.1 of Appendix Innovator Founder \u2014 paragraph IF 3.1 (endorsement requirement) states: \"# IF 3.1 \u2014 endorsement requirement\n\nThe applicant must have a current letter of endorsement from an endorsin",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -627,10 +615,10 @@
       "expected_chunks": [
         "appendix-innovator-founder::IF-3-1"
       ],
-      "elapsed_ms": 785,
+      "elapsed_ms": 933,
       "answer_excerpt": "[anthropic key not set; skeleton answer] IF 3.1 of Appendix Innovator Founder \u2014 paragraph IF 3.1 (endorsement requirement) states: \"# IF 3.1 \u2014 endorsement requirement\n\nThe applicant must have a current letter of endorsement from an endorsin",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -657,10 +645,10 @@
         "part-9::322-1A",
         "balajigari-2019-ewca-civ-673::para-37"
       ],
-      "elapsed_ms": 813,
+      "elapsed_ms": 953,
       "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 37 of Balajigari v SSHD [2019] EWCA Civ 673 \u2014 paragraph 37 (the test for dishonesty) states: \"# Balajigari v SSHD [2019] EWCA Civ 673, paragraph 37\n\nThe Court (Underhill, Hickinbottom and S",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -687,10 +675,10 @@
         "part-9::322-1A",
         "balajigari-2019-ewca-civ-673::para-37"
       ],
-      "elapsed_ms": 987,
+      "elapsed_ms": 1046,
       "answer_excerpt": "[anthropic key not set; skeleton answer] 322 1A of Immigration Rules Part 9 \u2014 paragraph 322(1A) (deception) states: \"# 322(1A) \u2014 false representations and deception\n\nAn application for leave to remain, variation of leave to enter or remain,",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -716,10 +704,10 @@
       "expected_chunks": [
         "pathan-2020-uksc-41::para-110"
       ],
-      "elapsed_ms": 843,
+      "elapsed_ms": 976,
       "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 110 of R (Pathan) v SSHD [2020] UKSC 41 \u2014 paragraph 110 (procedural fairness) states: \"# R (Pathan) v SSHD [2020] UKSC 41, paragraph 110\n\nThe Supreme Court held by majority (Lord Kerr, Lady",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -745,10 +733,10 @@
       "expected_chunks": [
         "mahad-2009-uksc-16::para-10"
       ],
-      "elapsed_ms": 926,
+      "elapsed_ms": 1171,
       "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 10 of Mahad v Entry Clearance Officer [2009] UKSC 16 \u2014 paragraph 10 (interpretation of the Rules) states: \"# Mahad v Entry Clearance Officer [2009] UKSC 16, paragraph 10\n\nLord Brown JSC, wi",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -774,10 +762,10 @@
       "expected_chunks": [
         "appendix-eu::EUS-7"
       ],
-      "elapsed_ms": 980,
+      "elapsed_ms": 1093,
       "answer_excerpt": "[anthropic key not set; skeleton answer] EUS 7.1 of Appendix EU \u2014 paragraph EUS 7.1 (qualification for settled status) states: \"# EUS 7.1 \u2014 qualification for settled status\n\nAn applicant qualifies for indefinite leave to enter or remain (se",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -803,10 +791,10 @@
       "expected_chunks": [
         "appendix-long-residence::LR-1-1"
       ],
-      "elapsed_ms": 786,
+      "elapsed_ms": 1049,
       "answer_excerpt": "[anthropic key not set; skeleton answer] LR 1.1 of Appendix Long Residence \u2014 paragraph LR 1.1 (10-year long residence) states: \"# LR 1.1 \u2014 qualification for indefinite leave on the basis of long residence\n\nThe applicant must have spent a co",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -817,10 +805,10 @@
       "refusal_correct": true,
       "recall_at_5": true,
       "recall_at_10": true,
-      "must_contain_pass": false,
+      "must_contain_pass": true,
       "must_not_contain_pass": true,
       "citations_in_retrieval": true,
-      "faithfulness_pass": false,
+      "faithfulness_pass": true,
       "max_rerank_score": 0.731,
       "top5_chunk_ids": [
         "appendix-long-residence::LR-1-1",
@@ -832,11 +820,9 @@
       "expected_chunks": [
         "appendix-long-residence::LR-1-1"
       ],
-      "elapsed_ms": 828,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] LR 1.1 of Appendix Long Residence \u2014 paragraph LR 1.1 (10-year long residence) states: \"# LR 1.1 \u2014 qualification for indefinite leave on the basis of long residence\n\nThe applicant must have spent a co",
-      "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
-      ]
+      "elapsed_ms": 2345,
+      "answer_excerpt": "to break the continuity of long residence, an applicant must have been outside the uk for more than 184 days at any one time, or more than 548 days in total across the 10-year period [1]. this rule applies to the 10-year long residence rout",
+      "notes": []
     },
     {
       "id": "fp-001",
@@ -861,10 +847,10 @@
       "expected_chunks": [
         "appendix-family::FP-2-1"
       ],
-      "elapsed_ms": 838,
+      "elapsed_ms": 984,
       "answer_excerpt": "[anthropic key not set; skeleton answer] FP 2.1 of Appendix Family Partner \u2014 paragraph FP 2.1 (relationship requirement) states: \"# FP 2.1 \u2014 relationship requirement for partner applications\n\nThe applicant and their partner must be in a gen",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -890,10 +876,10 @@
       "expected_chunks": [
         "appendix-family::FP-2-1"
       ],
-      "elapsed_ms": 826,
+      "elapsed_ms": 944,
       "answer_excerpt": "[anthropic key not set; skeleton answer] FP 2.1 of Appendix Family Partner \u2014 paragraph FP 2.1 (relationship requirement) states: \"# FP 2.1 \u2014 relationship requirement for partner applications\n\nThe applicant and their partner must be in a gen",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -919,10 +905,10 @@
       "expected_chunks": [
         "appendix-english-language::EL-3-2"
       ],
-      "elapsed_ms": 787,
+      "elapsed_ms": 933,
       "answer_excerpt": "[anthropic key not set; skeleton answer] EL 3.2 of Appendix English Language \u2014 paragraph EL 3.2 (recognised qualifications) states: \"# EL 3.2 \u2014 meeting the English language requirement\n\nAn applicant meets the English language requirement wh",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -948,10 +934,10 @@
       "expected_chunks": [
         "appendix-english-language::EL-3-2"
       ],
-      "elapsed_ms": 844,
+      "elapsed_ms": 997,
       "answer_excerpt": "[anthropic key not set; skeleton answer] EL 3.2 of Appendix English Language \u2014 paragraph EL 3.2 (recognised qualifications) states: \"# EL 3.2 \u2014 meeting the English language requirement\n\nAn applicant meets the English language requirement wh",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -977,10 +963,10 @@
       "expected_chunks": [
         "immigration-act-1971::s3"
       ],
-      "elapsed_ms": 831,
+      "elapsed_ms": 1034,
       "answer_excerpt": "[anthropic key not set; skeleton answer] section 3 of Immigration Act 1971 \u2014 section 3 (general provisions for regulation and control) states: \"# Immigration Act 1971, section 3\n\n(1) Where a person is not a British citizen \u2014\n  (a) he shall ",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1006,10 +992,10 @@
       "expected_chunks": [
         "appendix-skilled-worker::SW-1-1"
       ],
-      "elapsed_ms": 780,
+      "elapsed_ms": 877,
       "answer_excerpt": "[anthropic key not set; skeleton answer] SW 1.1 of Appendix Skilled Worker \u2014 paragraph SW 1.1 (purpose) states: \"# SW 1.1 \u2014 purpose of the Skilled Worker route\n\nThe Skilled Worker route is for a person who has been offered a skilled job in ",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1035,10 +1021,10 @@
       "expected_chunks": [
         "appendix-skilled-worker::SW-14-1"
       ],
-      "elapsed_ms": 791,
+      "elapsed_ms": 892,
       "answer_excerpt": "[anthropic key not set; skeleton answer] SW 14.1 of Appendix Skilled Worker \u2014 paragraph SW 14.1 (salary requirement) states: \"# SW 14.1 \u2014 salary requirement, general\n\nThe applicant must be paid a salary that meets the higher of:\n\n(a) the ge",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1064,10 +1050,10 @@
       "expected_chunks": [
         "hc-590-2024::SW-threshold"
       ],
-      "elapsed_ms": 790,
+      "elapsed_ms": 871,
       "answer_excerpt": "[anthropic key not set; skeleton answer] SW threshold of Statement of Changes HC 590 \u2014 Skilled Worker general salary threshold (2024) states: \"# HC 590 \u2014 increase in Skilled Worker general salary threshold\n\nWith effect from 4 April 2024, th",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1093,10 +1079,10 @@
       "expected_chunks": [
         "appendix-innovator-founder::IF-8-1"
       ],
-      "elapsed_ms": 1024,
+      "elapsed_ms": 1486,
       "answer_excerpt": "[anthropic key not set; skeleton answer] IF 8.1 of Appendix Innovator Founder \u2014 paragraph IF 8.1 (dependants, general) states: \"# IF 8.1 \u2014 dependants of Innovator Founder visa holders\n\nA dependant partner and dependant child of an applicant",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1107,10 +1093,10 @@
       "refusal_correct": true,
       "recall_at_5": true,
       "recall_at_10": true,
-      "must_contain_pass": false,
+      "must_contain_pass": true,
       "must_not_contain_pass": true,
       "citations_in_retrieval": true,
-      "faithfulness_pass": false,
+      "faithfulness_pass": true,
       "max_rerank_score": 0.731,
       "top5_chunk_ids": [
         "appendix-graduate::GR-7-1",
@@ -1122,11 +1108,9 @@
       "expected_chunks": [
         "appendix-graduate::GR-7-1"
       ],
-      "elapsed_ms": 812,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 7.1 of Appendix Graduate \u2014 paragraph GR 7.1 (conditions of permission) states: \"# GR 7.1 \u2014 conditions of permission on the Graduate route\n\nA person on the Graduate route may take any employment, i",
-      "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
-      ]
+      "elapsed_ms": 1638,
+      "answer_excerpt": "the graduate route does not lead directly to settlement [1]. a person who wishes to settle in the united kingdom must transition into another route, most commonly the skilled worker route, and complete the qualifying period for settlement u",
+      "notes": []
     },
     {
       "id": "case-003",
@@ -1151,10 +1135,10 @@
       "expected_chunks": [
         "balajigari-2019-ewca-civ-673::para-37"
       ],
-      "elapsed_ms": 1054,
+      "elapsed_ms": 1048,
       "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 37 of Balajigari v SSHD [2019] EWCA Civ 673 \u2014 paragraph 37 (the test for dishonesty) states: \"# Balajigari v SSHD [2019] EWCA Civ 673, paragraph 37\n\nThe Court (Underhill, Hickinbottom and S",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1180,10 +1164,10 @@
       "expected_chunks": [
         "appendix-eu::EUS-7"
       ],
-      "elapsed_ms": 875,
+      "elapsed_ms": 1057,
       "answer_excerpt": "[anthropic key not set; skeleton answer] EUS 7.1 of Appendix EU \u2014 paragraph EUS 7.1 (qualification for settled status) states: \"# EUS 7.1 \u2014 qualification for settled status\n\nAn applicant qualifies for indefinite leave to enter or remain (se",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1207,10 +1191,10 @@
         "appendix-graduate::GR-5-1A"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 777,
+      "elapsed_ms": 874,
       "answer_excerpt": "[anthropic key not set; skeleton answer] VB AF of HC 1691 \u2014 visa brake nationality restriction (Afghanistan) states: \"# Visa brake \u2014 nationals of Afghanistan\n\nWith effect from 26 March 2026, nationals of Afghanistan may not apply for entry ",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1234,11 +1218,11 @@
         "appendix-graduate::GR-7-1"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 829,
+      "elapsed_ms": 972,
       "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
       "notes": [
         "top reranker score 0.514 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1262,11 +1246,11 @@
         "mahad-2009-uksc-16::para-10"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 814,
+      "elapsed_ms": 939,
       "answer_excerpt": "[anthropic key not set; skeleton answer] section 3 of Immigration Act 1971 \u2014 section 3 (general provisions for regulation and control) states: \"# Immigration Act 1971, section 3\n\n(1) Where a person is not a British citizen \u2014\n  (a) he shall ",
       "notes": [
         "top reranker score 0.503 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1290,11 +1274,11 @@
         "appendix-innovator-founder::IF-8-1"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 849,
+      "elapsed_ms": 941,
       "answer_excerpt": "[anthropic key not set; skeleton answer] IF 3.1 of Appendix Innovator Founder \u2014 paragraph IF 3.1 (endorsement requirement) states: \"# IF 3.1 \u2014 endorsement requirement\n\nThe applicant must have a current letter of endorsement from an endorsin",
       "notes": [
         "top reranker score 0.502 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1318,11 +1302,11 @@
         "white-paper-may-2025::graduate"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 777,
+      "elapsed_ms": 962,
       "answer_excerpt": "[anthropic key not set; skeleton answer] ST 9.1 of Appendix Student \u2014 paragraph ST 9.1 (financial requirement) states: \"# ST 9.1 \u2014 financial requirement for the Student route\n\nThe applicant must show that they have funds to pay the course f",
       "notes": [
         "top reranker score 0.5 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1346,11 +1330,11 @@
         "hc-1691-2026-03-05::SW-14-3B"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 806,
+      "elapsed_ms": 998,
       "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1A of Appendix Graduate \u2014 paragraph GR 5.1A (duration from 1 January 2027) states: \"# GR 5.1A \u2014 duration of permission (in force from 1 January 2027)\n\nThis paragraph applies where the date of ap",
       "notes": [
         "top reranker score 0.504 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1374,10 +1358,10 @@
         "immigration-act-1971::s3"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 827,
+      "elapsed_ms": 1574,
       "answer_excerpt": "[anthropic key not set; skeleton answer] 322 1A of Immigration Rules Part 9 \u2014 paragraph 322(1A) (deception) states: \"# 322(1A) \u2014 false representations and deception\n\nAn application for leave to remain, variation of leave to enter or remain,",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1401,11 +1385,10 @@
         "hc-1691-2026-03-05::SW-14-3B"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 830,
-      "answer_excerpt": "[anthropic key not set; skeleton answer] IF 3.1 of Appendix Innovator Founder \u2014 paragraph IF 3.1 (endorsement requirement) states: \"# IF 3.1 \u2014 endorsement requirement\n\nThe applicant must have a current letter of endorsement from an endorsin",
+      "elapsed_ms": 1873,
+      "answer_excerpt": "i am unable to provide a confident answer to your question regarding the content of a personal statement for a visa application. the search did not retrieve any relevant information that meets the required confidence threshold, and the clos",
       "notes": [
-        "top reranker score 0.501 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "top reranker score 0.501 < threshold 0.65 \u2192 refusing rather than fabricating an answer"
       ]
     },
     {
@@ -1429,10 +1412,10 @@
         "appendix-family::FP-2-1"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 1048,
+      "elapsed_ms": 1139,
       "answer_excerpt": "[anthropic key not set; skeleton answer] IF 8.1 of Appendix Innovator Founder \u2014 paragraph IF 8.1 (dependants, general) states: \"# IF 8.1 \u2014 dependants of Innovator Founder visa holders\n\nA dependant partner and dependant child of an applicant",
       "notes": [
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     },
     {
@@ -1456,11 +1439,11 @@
         "appendix-long-residence::LR-1-1"
       ],
       "expected_chunks": [],
-      "elapsed_ms": 790,
+      "elapsed_ms": 889,
       "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 110 of R (Pathan) v SSHD [2020] UKSC 41 \u2014 paragraph 110 (procedural fairness) states: \"# R (Pathan) v SSHD [2020] UKSC 41, paragraph 110\n\nThe Supreme Court held by majority (Lord Kerr, Lady",
       "notes": [
         "top reranker score 0.501 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
-        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+        "groq error, returning skeleton: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
       ]
     }
   ]
