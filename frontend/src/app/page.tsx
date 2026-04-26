@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { streamQuery, type PipelineResult, type StageEvent, type SourceCard } from '@/lib/api';
+import { checkApiReachable, streamQuery, type PipelineResult, type StageEvent, type SourceCard } from '@/lib/api';
 import { CitedAnswer } from '@/components/CitedAnswer';
 import { SourceCardView } from '@/components/SourceCard';
 import { RetrievalTrace } from '@/components/RetrievalTrace';
@@ -23,6 +23,7 @@ export default function Home() {
   const [result, setResult] = useState<PipelineResult | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [hoveredCitation, setHoveredCitation] = useState<number | null>(null);
+  const [apiReachable, setApiReachable] = useState<boolean | null>(null);
 
   // ESC clears the result and returns to idle (the empty state).
   useEffect(() => {
@@ -31,6 +32,10 @@ export default function Home() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  useEffect(() => {
+    checkApiReachable().then(setApiReachable);
   }, []);
 
   function reset() {
@@ -76,6 +81,8 @@ export default function Home() {
       {view === 'running' && <ProgressBar />}
 
       <div className="container">
+        {apiReachable === false && <ApiOfflineBanner />}
+
         <header className="header">
           <h1 className="title serif">borderline.</h1>
           <Link href="/about" className="how-link mono">how this works</Link>
@@ -83,7 +90,7 @@ export default function Home() {
 
         <Ask
           onSubmit={submit}
-          disabled={view === 'running'}
+          disabled={view === 'running' || apiReachable === false}
           showExamples={view === 'idle'}
         />
 
@@ -440,6 +447,56 @@ function Footer() {
         }
       `}</style>
     </>
+  );
+}
+
+function ApiOfflineBanner() {
+  return (
+    <div className="banner">
+      <div className="banner-label mono">retrieval api offline</div>
+      <p className="banner-text serif">
+        the python pipeline (FastAPI + sentence-transformers + sqlite) does not fit on vercel's serverless runtime, so this deployed frontend cannot reach a live retrieval backend. to run the full pipeline locally — including hybrid retrieval, cross-encoder reranking, and groq/anthropic synthesis — clone the repo and run <code>scripts/dev.sh</code>. the corpus, pipeline source, and a 50-question evaluation set are all in the repo.
+      </p>
+      <p className="banner-link mono">
+        <a href="https://github.com/HARSHITB2003/borderline" target="_blank" rel="noreferrer">github.com/HARSHITB2003/borderline →</a>
+      </p>
+      <style jsx>{`
+        .banner {
+          background: var(--cream);
+          border-left: 2px solid var(--refusal);
+          padding: 18px 22px;
+          margin-bottom: 56px;
+        }
+        .banner-label {
+          font-family: var(--font-mono);
+          font-size: 11px;
+          letter-spacing: 0.15em;
+          text-transform: uppercase;
+          color: var(--refusal);
+          margin-bottom: 10px;
+        }
+        .banner-text {
+          font-family: var(--font-serif);
+          font-size: 15px;
+          color: var(--graphite);
+          line-height: 1.65;
+          margin: 0 0 10px 0;
+        }
+        .banner-text code {
+          font-family: var(--font-mono);
+          font-size: 13px;
+          background: var(--paper);
+          padding: 1px 6px;
+          color: var(--ink);
+        }
+        .banner-link a {
+          color: var(--crown);
+          font-size: 11px;
+          letter-spacing: 0.05em;
+          border-bottom: 1px solid var(--crown);
+        }
+      `}</style>
+    </div>
   );
 }
 

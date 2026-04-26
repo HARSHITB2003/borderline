@@ -86,6 +86,15 @@ export type CorpusStats = {
 
 const API = '/api/borderline';
 
+export async function checkApiReachable(): Promise<boolean> {
+  try {
+    const r = await fetch(`${API}/health`, { cache: 'no-store' });
+    return r.ok;
+  } catch {
+    return false;
+  }
+}
+
 export async function getAbout(): Promise<AboutInfo> {
   const r = await fetch(`${API}/about`, { cache: 'no-store' });
   if (!r.ok) throw new Error('about fetch failed');
