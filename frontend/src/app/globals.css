@@ -1,0 +1,94 @@
+/* Borderline — typography & palette.
+   Aesthetic brief: official document, not legal-tech SaaS.
+   Quiet, confident, almost boring on purpose. No gradients, no shadows. */
+
+:root {
+  /* paper */
+  --paper: #FAFAF7;
+  --cream: #F2F0E8;
+  --linen: #E5E1D2;
+
+  /* text */
+  --ink: #0B0C0F;
+  --graphite: #2D3036;
+  --pencil: #5C616B;
+  --faded: #98A0AC;
+
+  /* accents */
+  --crown: #1D3557;
+  --crown-soft: #DDE4ED;
+  --refusal: #6B5B3D;
+  --confidence: #2A553B;
+  --watermark: rgba(29, 53, 87, 0.04);
+
+  /* fonts — next/font injects --font-serif-loaded etc.; we wrap with system fallbacks */
+  --font-serif: var(--font-serif-loaded), 'Source Serif Pro', Georgia, serif;
+  --font-sans: var(--font-sans-loaded), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: var(--font-mono-loaded), 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: var(--crown);
+  text-decoration: none;
+  border-bottom: 1px solid var(--crown);
+}
+
+a:hover {
+  background: var(--crown-soft);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--crown-soft);
+  color: var(--ink);
+}
+
+/* utility */
+.mono { font-family: var(--font-mono); }
+.serif { font-family: var(--font-serif); }
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--pencil);
+  font-weight: 400;
+}
+
+hr.divider {
+  border: none;
+  border-top: 1px solid var(--linen);
+  margin: 32px 0;
+}
+
+/* progress bar — thin, top of page, crown-coloured */
+.progress-bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--crown);
+  transform-origin: left;
+  z-index: 50;
+  transition: transform 0.3s ease;
+}

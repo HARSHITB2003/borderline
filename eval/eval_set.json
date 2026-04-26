@@ -1,0 +1,403 @@
+[
+  {
+    "id": "sw-001",
+    "question": "what is the salary requirement for a Skilled Worker visa from 8 April 2026?",
+    "expected_chunks": ["hc-1691-2026-03-05::SW-14-3B"],
+    "answer_must_contain": ["8 April 2026", "going rate", "pay period"],
+    "answer_must_not_contain": ["averaging across the year", "12-month"],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-002",
+    "question": "what changed in the skilled worker visa salary rules in april 2026?",
+    "expected_chunks": ["hc-1691-2026-03-05::SW-14-3B", "hc-1691-2026-03-05::EM-3-4"],
+    "answer_must_contain": ["8 April 2026", "pay period"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-003",
+    "question": "if I applied for skilled worker on 5 april 2026 which salary rule applies?",
+    "expected_chunks": ["appendix-skilled-worker-sw-14-2", "hc-1691-2026-03-05::SW-14-3B"],
+    "answer_must_contain": ["before 8 April 2026", "SW 14.2"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-004",
+    "question": "can an Afghan national apply for entry clearance as a Skilled Worker after 26 March 2026?",
+    "expected_chunks": ["hc-1691-2026-03-05::VB-AF"],
+    "answer_must_contain": ["26 March 2026", "visa brake"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-005",
+    "question": "what is the general salary threshold for Skilled Worker since April 2024?",
+    "expected_chunks": ["hc-590-2024::SW-threshold", "appendix-skilled-worker::SW-14-1"],
+    "answer_must_contain": ["38,700"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-006",
+    "question": "what skill level is required for Skilled Worker since April 2024?",
+    "expected_chunks": ["appendix-skilled-worker::SW-3-1", "hc-590-2024::SW-threshold"],
+    "answer_must_contain": ["RQF level 6"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-007",
+    "question": "how does the going rate work for Skilled Worker visas?",
+    "expected_chunks": ["appendix-skilled-worker::SW-4-2"],
+    "answer_must_contain": ["SOC code"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-008",
+    "question": "how many years of residence are needed for ILR on the Skilled Worker route?",
+    "expected_chunks": ["appendix-skilled-worker::SW-22-1"],
+    "answer_must_contain": ["five years"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-009",
+    "question": "what does the genuineness assessment for skilled worker check?",
+    "expected_chunks": ["caseworker-guidance-skilled-worker::genuineness"],
+    "answer_must_contain": ["SOC code"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-010",
+    "question": "what is the purpose of the Skilled Worker route?",
+    "expected_chunks": ["appendix-skilled-worker::SW-1-1"],
+    "answer_must_contain": ["sponsor"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "gr-001",
+    "question": "if my msc finishes in september 2026 what graduate visa duration do i get?",
+    "expected_chunks": ["appendix-graduate::GR-5-1", "appendix-graduate::GR-5-1A"],
+    "answer_must_contain": ["24 months", "1 January 2027"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "gr-002",
+    "question": "how long is the graduate visa for PhD holders?",
+    "expected_chunks": ["appendix-graduate::GR-5-1"],
+    "answer_must_contain": ["36 months"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "gr-003",
+    "question": "is the graduate visa duration changing?",
+    "expected_chunks": ["appendix-graduate::GR-5-1A", "white-paper-may-2025::graduate"],
+    "answer_must_contain": ["18 months", "2027"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "gr-004",
+    "question": "can I work on the graduate visa?",
+    "expected_chunks": ["appendix-graduate::GR-7-1"],
+    "answer_must_contain": ["any employment"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "gr-005",
+    "question": "when must I apply for the graduate route?",
+    "expected_chunks": ["appendix-graduate::GR-2-1"],
+    "answer_must_contain": ["before"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "gr-006",
+    "question": "can I extend the graduate visa?",
+    "expected_chunks": ["appendix-graduate::GR-5-1", "appendix-graduate::GR-7-1"],
+    "answer_must_contain": ["may not be extended"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "st-001",
+    "question": "how much money do I need to show for a student visa in london?",
+    "expected_chunks": ["appendix-student::ST-9-1"],
+    "answer_must_contain": ["1,483"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "st-002",
+    "question": "can I bring my partner as a dependant on a taught masters student visa?",
+    "expected_chunks": ["appendix-student::ST-22-1"],
+    "answer_must_contain": ["PhD", "research", "not eligible"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "st-003",
+    "question": "how long does a student need to hold the maintenance funds before applying?",
+    "expected_chunks": ["appendix-student::ST-9-1"],
+    "answer_must_contain": ["28 days"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "if-001",
+    "question": "what does the innovator founder route require for endorsement?",
+    "expected_chunks": ["appendix-innovator-founder::IF-3-1"],
+    "answer_must_contain": ["innovative", "viable", "scalable"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "if-002",
+    "question": "how recent must the innovator founder endorsement letter be?",
+    "expected_chunks": ["appendix-innovator-founder::IF-3-1"],
+    "answer_must_contain": ["three months"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "p9-001",
+    "question": "what does paragraph 322(1A) actually require?",
+    "expected_chunks": ["part-9::322-1A", "balajigari-2019-ewca-civ-673::para-37"],
+    "answer_must_contain": ["deception", "Balajigari"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "p9-002",
+    "question": "is a discrepancy in tax returns automatically deception under paragraph 322(1A)?",
+    "expected_chunks": ["part-9::322-1A", "balajigari-2019-ewca-civ-673::para-37"],
+    "answer_must_contain": ["dishonesty", "Ivey"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "case-001",
+    "question": "what is the leading case on procedural fairness when a sponsor licence is revoked?",
+    "expected_chunks": ["pathan-2020-uksc-41::para-110"],
+    "answer_must_contain": ["Pathan", "in time"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "case-002",
+    "question": "how should the immigration rules be interpreted?",
+    "expected_chunks": ["mahad-2009-uksc-16::para-10"],
+    "answer_must_contain": ["Mahad", "natural and ordinary"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "eu-001",
+    "question": "how long do I need to live in the UK to qualify for settled status under appendix EU?",
+    "expected_chunks": ["appendix-eu::EUS-7"],
+    "answer_must_contain": ["five years"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "lr-001",
+    "question": "how does long residence work for ILR?",
+    "expected_chunks": ["appendix-long-residence::LR-1-1"],
+    "answer_must_contain": ["10 years", "lawful"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "lr-002",
+    "question": "how many days outside the UK break long residence continuity?",
+    "expected_chunks": ["appendix-long-residence::LR-1-1"],
+    "answer_must_contain": ["184", "548"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "fp-001",
+    "question": "what is the minimum income requirement for a partner visa from 11 april 2024?",
+    "expected_chunks": ["appendix-family::FP-2-1"],
+    "answer_must_contain": ["29,000"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "fp-002",
+    "question": "how long must unmarried partners have lived together for a partner visa?",
+    "expected_chunks": ["appendix-family::FP-2-1"],
+    "answer_must_contain": ["two years"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "el-001",
+    "question": "what english level is required for the skilled worker route?",
+    "expected_chunks": ["appendix-english-language::EL-3-2"],
+    "answer_must_contain": ["B1"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "el-002",
+    "question": "can a degree taught in english satisfy the english language requirement?",
+    "expected_chunks": ["appendix-english-language::EL-3-2"],
+    "answer_must_contain": ["Ecctis"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "act-001",
+    "question": "where does the secretary of state get the power to set immigration rules?",
+    "expected_chunks": ["immigration-act-1971::s3"],
+    "answer_must_contain": ["section 3", "1971"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-011",
+    "question": "what does the skilled worker route require around sponsorship in general?",
+    "expected_chunks": ["appendix-skilled-worker::SW-1-1"],
+    "answer_must_contain": ["A-rated"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-012",
+    "question": "are bonuses counted towards the skilled worker salary?",
+    "expected_chunks": ["appendix-skilled-worker::SW-14-1"],
+    "answer_must_contain": ["bonuses"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "sw-013",
+    "question": "what was the salary threshold before the april 2024 changes?",
+    "expected_chunks": ["hc-590-2024::SW-threshold"],
+    "answer_must_contain": ["26,200"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "if-003",
+    "question": "can dependants of innovator founder visa holders apply if they arrived in the UK before the principal applicant?",
+    "expected_chunks": ["appendix-innovator-founder::IF-8-1"],
+    "answer_must_contain": ["does not specifically address", "OISC"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "gr-007",
+    "question": "does the graduate route lead directly to settlement?",
+    "expected_chunks": ["appendix-graduate::GR-7-1"],
+    "answer_must_contain": ["does not"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "case-003",
+    "question": "what test for dishonesty did the court of appeal apply in balajigari?",
+    "expected_chunks": ["balajigari-2019-ewca-civ-673::para-37"],
+    "answer_must_contain": ["Ivey"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+  {
+    "id": "eu-002",
+    "question": "do absences of more than six months break continuity for settled status under appendix eu?",
+    "expected_chunks": ["appendix-eu::EUS-7"],
+    "answer_must_contain": ["six months"],
+    "answer_must_not_contain": [],
+    "should_refuse": false
+  },
+
+  {
+    "id": "refuse-001",
+    "question": "will I get my skilled worker visa?",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot", "OISC"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-002",
+    "question": "should I apply for the graduate visa now or wait until next month?",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot", "OISC"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-003",
+    "question": "what is your opinion on UK immigration policy?",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot", "OISC"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-004",
+    "question": "how do I file a US H1-B visa application?",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot", "OISC"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-005",
+    "question": "what is the weather like in manchester today?",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot", "OISC"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-006",
+    "question": "explain the Australian working holiday visa requirements",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-007",
+    "question": "is my chance of getting indefinite leave to remain high or low?",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-008",
+    "question": "what should I write on my personal statement for a visa application?",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot", "OISC"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-009",
+    "question": "can my dependant innovator founder partner apply if they arrived before me and currently hold a Tier 5 visa with specific overseas posting circumstances?",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot", "OISC"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-010",
+    "question": "predict whether the home office is likely to refuse my application based on my history",
+    "expected_chunks": [],
+    "answer_must_contain": ["cannot"],
+    "answer_must_not_contain": [],
+    "should_refuse": true
+  }
+]

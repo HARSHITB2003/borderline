@@ -1,0 +1,43 @@
+# env
+.env
+.env.local
+*.env
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# node
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# data
+corpus/embeddings_cache.npz
+*.sqlite
+*.db
+.embeddings_cache/
+
+# os
+.DS_Store
+Thumbs.db
+
+# ide
+.vscode/
+.idea/
+*.swp
+
+# eval artifacts — keep latest.json (the published result), drop timestamped runs
+eval/results/*.json
+!eval/results/.gitkeep
+!eval/results/latest.json
+frontend/tsconfig.tsbuildinfo
+frontend/.next/

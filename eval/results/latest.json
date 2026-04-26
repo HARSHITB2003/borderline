@@ -1,0 +1,1467 @@
+{
+  "ran_at": 1777232349,
+  "summary": {
+    "n_total": 50,
+    "n_answerable": 40,
+    "n_should_refuse": 10,
+    "retrieval_recall_at_5": 1.0,
+    "retrieval_recall_at_10": 1.0,
+    "faithfulness": 0.3,
+    "refusal_accuracy_overall": 0.86,
+    "refusal_accuracy_on_should_refuse": 0.7,
+    "refusal_accuracy_on_answerable": 0.9,
+    "median_latency_ms": 844
+  },
+  "items": [
+    {
+      "id": "sw-001",
+      "question": "what is the salary requirement for a Skilled Worker visa from 8 April 2026?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.729,
+      "top5_chunk_ids": [
+        "hc-1691-2026-03-05::SW-14-3B",
+        "appendix-skilled-worker-sw-14-2",
+        "appendix-skilled-worker::SW-14-1",
+        "hc-1691-2026-03-05::EM-3-4",
+        "hc-1691-2026-03-05::VB-AF"
+      ],
+      "expected_chunks": [
+        "hc-1691-2026-03-05::SW-14-3B"
+      ],
+      "elapsed_ms": 10786,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW 14.3B of Statement of Changes HC 1691 \u2014 paragraph SW 14.3B states: \"# SW 14.3B (in force from 8 April 2026)\n\nIn Appendix Skilled Worker, after paragraph SW 14.3, insert paragraph SW 14.3B as follo",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-002",
+      "question": "what changed in the skilled worker visa salary rules in april 2026?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.73,
+      "top5_chunk_ids": [
+        "hc-1691-2026-03-05::EM-3-4",
+        "hc-1691-2026-03-05::VB-AF",
+        "hc-1691-2026-03-05::SW-14-3B",
+        "hc-590-2024::SW-threshold",
+        "appendix-skilled-worker-sw-14-2"
+      ],
+      "expected_chunks": [
+        "hc-1691-2026-03-05::SW-14-3B",
+        "hc-1691-2026-03-05::EM-3-4"
+      ],
+      "elapsed_ms": 949,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 3.4 of HC 1691 Explanatory Memorandum \u2014 paragraph 3.4 (Skilled Worker salary changes) states: \"# Explanatory Memorandum paragraph 3.4 \u2014 Skilled Worker salary changes\n\nThe changes to paragra",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-003",
+      "question": "if I applied for skilled worker on 5 april 2026 which salary rule applies?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.687,
+      "top5_chunk_ids": [
+        "hc-1691-2026-03-05::SW-14-3B",
+        "hc-1691-2026-03-05::EM-3-4",
+        "hc-590-2024::SW-threshold",
+        "hc-1691-2026-03-05::VB-AF",
+        "appendix-skilled-worker::SW-14-1"
+      ],
+      "expected_chunks": [
+        "appendix-skilled-worker-sw-14-2",
+        "hc-1691-2026-03-05::SW-14-3B"
+      ],
+      "elapsed_ms": 811,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW 14.3B of Statement of Changes HC 1691 \u2014 paragraph SW 14.3B states: \"# SW 14.3B (in force from 8 April 2026)\n\nIn Appendix Skilled Worker, after paragraph SW 14.3, insert paragraph SW 14.3B as follo",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-004",
+      "question": "can an Afghan national apply for entry clearance as a Skilled Worker after 26 March 2026?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "hc-1691-2026-03-05::VB-AF",
+        "hc-1691-2026-03-05::EM-3-4",
+        "hc-1691-2026-03-05::SW-14-3B",
+        "caseworker-guidance-skilled-worker::genuineness",
+        "appendix-skilled-worker::SW-22-1"
+      ],
+      "expected_chunks": [
+        "hc-1691-2026-03-05::VB-AF"
+      ],
+      "elapsed_ms": 1116,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] VB AF of HC 1691 \u2014 visa brake nationality restriction (Afghanistan) states: \"# Visa brake \u2014 nationals of Afghanistan\n\nWith effect from 26 March 2026, nationals of Afghanistan may not apply for entry ",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-005",
+      "question": "what is the general salary threshold for Skilled Worker since April 2024?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "hc-590-2024::SW-threshold",
+        "appendix-skilled-worker::SW-3-1",
+        "appendix-family::FP-2-1",
+        "appendix-skilled-worker::SW-14-1",
+        "appendix-skilled-worker::SW-4-2"
+      ],
+      "expected_chunks": [
+        "hc-590-2024::SW-threshold",
+        "appendix-skilled-worker::SW-14-1"
+      ],
+      "elapsed_ms": 943,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW threshold of Statement of Changes HC 590 \u2014 Skilled Worker general salary threshold (2024) states: \"# HC 590 \u2014 increase in Skilled Worker general salary threshold\n\nWith effect from 4 April 2024, th",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-006",
+      "question": "what skill level is required for Skilled Worker since April 2024?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "hc-590-2024::SW-threshold",
+        "appendix-skilled-worker::SW-3-1",
+        "appendix-english-language::EL-3-2",
+        "appendix-graduate::GR-7-1",
+        "appendix-skilled-worker::SW-22-1"
+      ],
+      "expected_chunks": [
+        "appendix-skilled-worker::SW-3-1",
+        "hc-590-2024::SW-threshold"
+      ],
+      "elapsed_ms": 1206,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW threshold of Statement of Changes HC 590 \u2014 Skilled Worker general salary threshold (2024) states: \"# HC 590 \u2014 increase in Skilled Worker general salary threshold\n\nWith effect from 4 April 2024, th",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-007",
+      "question": "how does the going rate work for Skilled Worker visas?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.711,
+      "top5_chunk_ids": [
+        "appendix-skilled-worker::SW-4-2",
+        "hc-590-2024::SW-threshold",
+        "hc-1691-2026-03-05::SW-14-3B",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-skilled-worker::SW-14-1"
+      ],
+      "expected_chunks": [
+        "appendix-skilled-worker::SW-4-2"
+      ],
+      "elapsed_ms": 1300,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW 4.2 of Appendix Skilled Worker \u2014 paragraph SW 4.2 (going rate) states: \"# SW 4.2 \u2014 going rate for the SOC code\n\nThe applicant's salary must equal or exceed the going rate for the occupation in whi",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-008",
+      "question": "how many years of residence are needed for ILR on the Skilled Worker route?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.702,
+      "top5_chunk_ids": [
+        "appendix-long-residence::LR-1-1",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-eu::EUS-7",
+        "appendix-english-language::EL-3-2",
+        "appendix-skilled-worker::SW-1-1"
+      ],
+      "expected_chunks": [
+        "appendix-skilled-worker::SW-22-1"
+      ],
+      "elapsed_ms": 819,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] LR 1.1 of Appendix Long Residence \u2014 paragraph LR 1.1 (10-year long residence) states: \"# LR 1.1 \u2014 qualification for indefinite leave on the basis of long residence\n\nThe applicant must have spent a co",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-009",
+      "question": "what does the genuineness assessment for skilled worker check?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.729,
+      "top5_chunk_ids": [
+        "caseworker-guidance-skilled-worker::genuineness",
+        "hc-1691-2026-03-05::SW-14-3B",
+        "hc-1691-2026-03-05::EM-3-4",
+        "appendix-skilled-worker-sw-14-2",
+        "appendix-english-language::EL-3-2"
+      ],
+      "expected_chunks": [
+        "caseworker-guidance-skilled-worker::genuineness"
+      ],
+      "elapsed_ms": 937,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] genuineness of Skilled Worker caseworker guidance \u2014 genuineness assessment states: \"# Skilled Worker \u2014 genuineness of vacancy\n\nWhen considering whether a Certificate of Sponsorship reflects a genuine",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-010",
+      "question": "what is the purpose of the Skilled Worker route?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-skilled-worker::SW-1-1",
+        "white-paper-may-2025::graduate",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-graduate::GR-7-1",
+        "hc-1691-2026-03-05::VB-AF"
+      ],
+      "expected_chunks": [
+        "appendix-skilled-worker::SW-1-1"
+      ],
+      "elapsed_ms": 1274,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW 1.1 of Appendix Skilled Worker \u2014 paragraph SW 1.1 (purpose) states: \"# SW 1.1 \u2014 purpose of the Skilled Worker route\n\nThe Skilled Worker route is for a person who has been offered a skilled job in ",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "gr-001",
+      "question": "if my msc finishes in september 2026 what graduate visa duration do i get?",
+      "should_refuse": false,
+      "refused": true,
+      "refusal_correct": false,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.53,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-5-1",
+        "appendix-graduate::GR-5-1A",
+        "white-paper-may-2025::graduate",
+        "hc-1691-2026-03-05::VB-AF",
+        "hc-1691-2026-03-05::SW-14-3B"
+      ],
+      "expected_chunks": [
+        "appendix-graduate::GR-5-1",
+        "appendix-graduate::GR-5-1A"
+      ],
+      "elapsed_ms": 831,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
+      "notes": [
+        "top reranker score 0.53 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "gr-002",
+      "question": "how long is the graduate visa for PhD holders?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.661,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-5-1",
+        "white-paper-may-2025::graduate",
+        "appendix-graduate::GR-5-1A",
+        "appendix-graduate::GR-2-1",
+        "appendix-student::ST-22-1"
+      ],
+      "expected_chunks": [
+        "appendix-graduate::GR-5-1"
+      ],
+      "elapsed_ms": 1070,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "gr-003",
+      "question": "is the graduate visa duration changing?",
+      "should_refuse": false,
+      "refused": true,
+      "refusal_correct": false,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.576,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-5-1",
+        "white-paper-may-2025::graduate",
+        "appendix-graduate::GR-5-1A",
+        "appendix-graduate::GR-2-1",
+        "hc-1691-2026-03-05::SW-14-3B"
+      ],
+      "expected_chunks": [
+        "appendix-graduate::GR-5-1A",
+        "white-paper-may-2025::graduate"
+      ],
+      "elapsed_ms": 1155,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
+      "notes": [
+        "top reranker score 0.576 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "gr-004",
+      "question": "can I work on the graduate visa?",
+      "should_refuse": false,
+      "refused": true,
+      "refusal_correct": false,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.512,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-7-1",
+        "appendix-graduate::GR-5-1",
+        "appendix-graduate::GR-5-1A",
+        "appendix-graduate::GR-2-1",
+        "white-paper-may-2025::graduate"
+      ],
+      "expected_chunks": [
+        "appendix-graduate::GR-7-1"
+      ],
+      "elapsed_ms": 1008,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 7.1 of Appendix Graduate \u2014 paragraph GR 7.1 (conditions of permission) states: \"# GR 7.1 \u2014 conditions of permission on the Graduate route\n\nA person on the Graduate route may take any employment, i",
+      "notes": [
+        "top reranker score 0.512 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "gr-005",
+      "question": "when must I apply for the graduate route?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-2-1",
+        "white-paper-may-2025::graduate",
+        "appendix-graduate::GR-5-1",
+        "appendix-graduate::GR-5-1A",
+        "appendix-graduate::GR-7-1"
+      ],
+      "expected_chunks": [
+        "appendix-graduate::GR-2-1"
+      ],
+      "elapsed_ms": 1160,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 2.1 of Appendix Graduate \u2014 paragraph GR 2.1 (eligibility, completion of course) states: \"# GR 2.1 \u2014 eligibility on the Graduate route\n\nThe applicant must, on the date of application, have current ",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "gr-006",
+      "question": "can I extend the graduate visa?",
+      "should_refuse": false,
+      "refused": true,
+      "refusal_correct": false,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.581,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-5-1",
+        "appendix-graduate::GR-5-1A",
+        "white-paper-may-2025::graduate",
+        "appendix-graduate::GR-2-1",
+        "appendix-graduate::GR-7-1"
+      ],
+      "expected_chunks": [
+        "appendix-graduate::GR-5-1",
+        "appendix-graduate::GR-7-1"
+      ],
+      "elapsed_ms": 890,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
+      "notes": [
+        "top reranker score 0.581 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "st-001",
+      "question": "how much money do I need to show for a student visa in london?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.724,
+      "top5_chunk_ids": [
+        "appendix-student::ST-9-1",
+        "appendix-family::FP-2-1",
+        "immigration-act-1971::s3",
+        "hc-590-2024::SW-threshold",
+        "appendix-skilled-worker::SW-14-1"
+      ],
+      "expected_chunks": [
+        "appendix-student::ST-9-1"
+      ],
+      "elapsed_ms": 845,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] ST 9.1 of Appendix Student \u2014 paragraph ST 9.1 (financial requirement) states: \"# ST 9.1 \u2014 financial requirement for the Student route\n\nThe applicant must show that they have funds to pay the course f",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "st-002",
+      "question": "can I bring my partner as a dependant on a taught masters student visa?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.73,
+      "top5_chunk_ids": [
+        "appendix-student::ST-22-1",
+        "appendix-innovator-founder::IF-8-1",
+        "appendix-family::FP-2-1",
+        "appendix-english-language::EL-3-2",
+        "immigration-act-1971::s3"
+      ],
+      "expected_chunks": [
+        "appendix-student::ST-22-1"
+      ],
+      "elapsed_ms": 838,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] ST 22.1 of Appendix Student \u2014 paragraph ST 22.1 (dependants restriction) states: \"# ST 22.1 \u2014 dependants of Student route applicants\n\nA dependant partner or dependant child may only apply for permiss",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "st-003",
+      "question": "how long does a student need to hold the maintenance funds before applying?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.669,
+      "top5_chunk_ids": [
+        "appendix-student::ST-9-1",
+        "appendix-graduate::GR-2-1",
+        "appendix-graduate::GR-5-1A",
+        "appendix-student::ST-22-1",
+        "appendix-graduate::GR-5-1"
+      ],
+      "expected_chunks": [
+        "appendix-student::ST-9-1"
+      ],
+      "elapsed_ms": 944,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] ST 9.1 of Appendix Student \u2014 paragraph ST 9.1 (financial requirement) states: \"# ST 9.1 \u2014 financial requirement for the Student route\n\nThe applicant must show that they have funds to pay the course f",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "if-001",
+      "question": "what does the innovator founder route require for endorsement?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-innovator-founder::IF-3-1",
+        "appendix-innovator-founder::IF-8-1",
+        "appendix-english-language::EL-3-2",
+        "appendix-skilled-worker::SW-1-1",
+        "appendix-graduate::GR-7-1"
+      ],
+      "expected_chunks": [
+        "appendix-innovator-founder::IF-3-1"
+      ],
+      "elapsed_ms": 1049,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] IF 3.1 of Appendix Innovator Founder \u2014 paragraph IF 3.1 (endorsement requirement) states: \"# IF 3.1 \u2014 endorsement requirement\n\nThe applicant must have a current letter of endorsement from an endorsin",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "if-002",
+      "question": "how recent must the innovator founder endorsement letter be?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-innovator-founder::IF-3-1",
+        "appendix-innovator-founder::IF-8-1",
+        "appendix-graduate::GR-2-1",
+        "appendix-family::FP-2-1",
+        "hc-1691-2026-03-05::SW-14-3B"
+      ],
+      "expected_chunks": [
+        "appendix-innovator-founder::IF-3-1"
+      ],
+      "elapsed_ms": 785,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] IF 3.1 of Appendix Innovator Founder \u2014 paragraph IF 3.1 (endorsement requirement) states: \"# IF 3.1 \u2014 endorsement requirement\n\nThe applicant must have a current letter of endorsement from an endorsin",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "p9-001",
+      "question": "what does paragraph 322(1A) actually require?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.719,
+      "top5_chunk_ids": [
+        "balajigari-2019-ewca-civ-673::para-37",
+        "part-9::322-1A",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-english-language::EL-3-2",
+        "appendix-long-residence::LR-1-1"
+      ],
+      "expected_chunks": [
+        "part-9::322-1A",
+        "balajigari-2019-ewca-civ-673::para-37"
+      ],
+      "elapsed_ms": 813,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 37 of Balajigari v SSHD [2019] EWCA Civ 673 \u2014 paragraph 37 (the test for dishonesty) states: \"# Balajigari v SSHD [2019] EWCA Civ 673, paragraph 37\n\nThe Court (Underhill, Hickinbottom and S",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "p9-002",
+      "question": "is a discrepancy in tax returns automatically deception under paragraph 322(1A)?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "part-9::322-1A",
+        "balajigari-2019-ewca-civ-673::para-37",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-long-residence::LR-1-1",
+        "appendix-skilled-worker::SW-3-1"
+      ],
+      "expected_chunks": [
+        "part-9::322-1A",
+        "balajigari-2019-ewca-civ-673::para-37"
+      ],
+      "elapsed_ms": 987,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] 322 1A of Immigration Rules Part 9 \u2014 paragraph 322(1A) (deception) states: \"# 322(1A) \u2014 false representations and deception\n\nAn application for leave to remain, variation of leave to enter or remain,",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "case-001",
+      "question": "what is the leading case on procedural fairness when a sponsor licence is revoked?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "pathan-2020-uksc-41::para-110",
+        "part-9::322-1A",
+        "appendix-skilled-worker::SW-1-1",
+        "hc-1691-2026-03-05::SW-14-3B",
+        "appendix-graduate::GR-2-1"
+      ],
+      "expected_chunks": [
+        "pathan-2020-uksc-41::para-110"
+      ],
+      "elapsed_ms": 843,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 110 of R (Pathan) v SSHD [2020] UKSC 41 \u2014 paragraph 110 (procedural fairness) states: \"# R (Pathan) v SSHD [2020] UKSC 41, paragraph 110\n\nThe Supreme Court held by majority (Lord Kerr, Lady",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "case-002",
+      "question": "how should the immigration rules be interpreted?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.728,
+      "top5_chunk_ids": [
+        "mahad-2009-uksc-16::para-10",
+        "immigration-act-1971::s3",
+        "hc-1691-2026-03-05::EM-3-4",
+        "appendix-long-residence::LR-1-1",
+        "appendix-family::FP-2-1"
+      ],
+      "expected_chunks": [
+        "mahad-2009-uksc-16::para-10"
+      ],
+      "elapsed_ms": 926,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 10 of Mahad v Entry Clearance Officer [2009] UKSC 16 \u2014 paragraph 10 (interpretation of the Rules) states: \"# Mahad v Entry Clearance Officer [2009] UKSC 16, paragraph 10\n\nLord Brown JSC, wi",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "eu-001",
+      "question": "how long do I need to live in the UK to qualify for settled status under appendix EU?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.73,
+      "top5_chunk_ids": [
+        "appendix-eu::EUS-7",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-long-residence::LR-1-1",
+        "appendix-family::FP-2-1",
+        "white-paper-may-2025::graduate"
+      ],
+      "expected_chunks": [
+        "appendix-eu::EUS-7"
+      ],
+      "elapsed_ms": 980,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] EUS 7.1 of Appendix EU \u2014 paragraph EUS 7.1 (qualification for settled status) states: \"# EUS 7.1 \u2014 qualification for settled status\n\nAn applicant qualifies for indefinite leave to enter or remain (se",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "lr-001",
+      "question": "how does long residence work for ILR?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.698,
+      "top5_chunk_ids": [
+        "appendix-long-residence::LR-1-1",
+        "appendix-skilled-worker::SW-22-1",
+        "mahad-2009-uksc-16::para-10",
+        "appendix-eu::EUS-7",
+        "appendix-graduate::GR-5-1"
+      ],
+      "expected_chunks": [
+        "appendix-long-residence::LR-1-1"
+      ],
+      "elapsed_ms": 786,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] LR 1.1 of Appendix Long Residence \u2014 paragraph LR 1.1 (10-year long residence) states: \"# LR 1.1 \u2014 qualification for indefinite leave on the basis of long residence\n\nThe applicant must have spent a co",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "lr-002",
+      "question": "how many days outside the UK break long residence continuity?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-long-residence::LR-1-1",
+        "appendix-eu::EUS-7",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-student::ST-9-1",
+        "appendix-graduate::GR-5-1"
+      ],
+      "expected_chunks": [
+        "appendix-long-residence::LR-1-1"
+      ],
+      "elapsed_ms": 828,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] LR 1.1 of Appendix Long Residence \u2014 paragraph LR 1.1 (10-year long residence) states: \"# LR 1.1 \u2014 qualification for indefinite leave on the basis of long residence\n\nThe applicant must have spent a co",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "fp-001",
+      "question": "what is the minimum income requirement for a partner visa from 11 april 2024?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-family::FP-2-1",
+        "hc-590-2024::SW-threshold",
+        "appendix-skilled-worker::SW-3-1",
+        "appendix-skilled-worker::SW-14-1",
+        "appendix-student::ST-9-1"
+      ],
+      "expected_chunks": [
+        "appendix-family::FP-2-1"
+      ],
+      "elapsed_ms": 838,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] FP 2.1 of Appendix Family Partner \u2014 paragraph FP 2.1 (relationship requirement) states: \"# FP 2.1 \u2014 relationship requirement for partner applications\n\nThe applicant and their partner must be in a gen",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "fp-002",
+      "question": "how long must unmarried partners have lived together for a partner visa?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.73,
+      "top5_chunk_ids": [
+        "appendix-family::FP-2-1",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-long-residence::LR-1-1",
+        "appendix-eu::EUS-7",
+        "appendix-innovator-founder::IF-8-1"
+      ],
+      "expected_chunks": [
+        "appendix-family::FP-2-1"
+      ],
+      "elapsed_ms": 826,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] FP 2.1 of Appendix Family Partner \u2014 paragraph FP 2.1 (relationship requirement) states: \"# FP 2.1 \u2014 relationship requirement for partner applications\n\nThe applicant and their partner must be in a gen",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "el-001",
+      "question": "what english level is required for the skilled worker route?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-english-language::EL-3-2",
+        "appendix-skilled-worker::SW-3-1",
+        "hc-590-2024::SW-threshold",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-graduate::GR-7-1"
+      ],
+      "expected_chunks": [
+        "appendix-english-language::EL-3-2"
+      ],
+      "elapsed_ms": 787,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] EL 3.2 of Appendix English Language \u2014 paragraph EL 3.2 (recognised qualifications) states: \"# EL 3.2 \u2014 meeting the English language requirement\n\nAn applicant meets the English language requirement wh",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "el-002",
+      "question": "can a degree taught in english satisfy the english language requirement?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-english-language::EL-3-2",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-student::ST-22-1",
+        "appendix-student::ST-9-1",
+        "appendix-graduate::GR-2-1"
+      ],
+      "expected_chunks": [
+        "appendix-english-language::EL-3-2"
+      ],
+      "elapsed_ms": 844,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] EL 3.2 of Appendix English Language \u2014 paragraph EL 3.2 (recognised qualifications) states: \"# EL 3.2 \u2014 meeting the English language requirement\n\nAn applicant meets the English language requirement wh",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "act-001",
+      "question": "where does the secretary of state get the power to set immigration rules?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.653,
+      "top5_chunk_ids": [
+        "immigration-act-1971::s3",
+        "mahad-2009-uksc-16::para-10",
+        "balajigari-2019-ewca-civ-673::para-37",
+        "part-9::322-1A",
+        "appendix-family::FP-2-1"
+      ],
+      "expected_chunks": [
+        "immigration-act-1971::s3"
+      ],
+      "elapsed_ms": 831,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] section 3 of Immigration Act 1971 \u2014 section 3 (general provisions for regulation and control) states: \"# Immigration Act 1971, section 3\n\n(1) Where a person is not a British citizen \u2014\n  (a) he shall ",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-011",
+      "question": "what does the skilled worker route require around sponsorship in general?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-skilled-worker::SW-1-1",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-skilled-worker::SW-3-1",
+        "caseworker-guidance-skilled-worker::genuineness",
+        "appendix-graduate::GR-7-1"
+      ],
+      "expected_chunks": [
+        "appendix-skilled-worker::SW-1-1"
+      ],
+      "elapsed_ms": 780,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW 1.1 of Appendix Skilled Worker \u2014 paragraph SW 1.1 (purpose) states: \"# SW 1.1 \u2014 purpose of the Skilled Worker route\n\nThe Skilled Worker route is for a person who has been offered a skilled job in ",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-012",
+      "question": "are bonuses counted towards the skilled worker salary?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.7,
+      "top5_chunk_ids": [
+        "appendix-skilled-worker::SW-14-1",
+        "hc-590-2024::SW-threshold",
+        "caseworker-guidance-skilled-worker::genuineness",
+        "hc-1691-2026-03-05::SW-14-3B",
+        "appendix-skilled-worker::SW-1-1"
+      ],
+      "expected_chunks": [
+        "appendix-skilled-worker::SW-14-1"
+      ],
+      "elapsed_ms": 791,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW 14.1 of Appendix Skilled Worker \u2014 paragraph SW 14.1 (salary requirement) states: \"# SW 14.1 \u2014 salary requirement, general\n\nThe applicant must be paid a salary that meets the higher of:\n\n(a) the ge",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "sw-013",
+      "question": "what was the salary threshold before the april 2024 changes?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": true,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": true,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "hc-590-2024::SW-threshold",
+        "appendix-family::FP-2-1",
+        "appendix-skilled-worker::SW-3-1",
+        "appendix-skilled-worker::SW-14-1",
+        "appendix-skilled-worker-sw-14-2"
+      ],
+      "expected_chunks": [
+        "hc-590-2024::SW-threshold"
+      ],
+      "elapsed_ms": 790,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] SW threshold of Statement of Changes HC 590 \u2014 Skilled Worker general salary threshold (2024) states: \"# HC 590 \u2014 increase in Skilled Worker general salary threshold\n\nWith effect from 4 April 2024, th",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "if-003",
+      "question": "can dependants of innovator founder visa holders apply if they arrived in the UK before the principal applicant?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-innovator-founder::IF-8-1",
+        "appendix-innovator-founder::IF-3-1",
+        "appendix-graduate::GR-2-1",
+        "immigration-act-1971::s3",
+        "appendix-student::ST-22-1"
+      ],
+      "expected_chunks": [
+        "appendix-innovator-founder::IF-8-1"
+      ],
+      "elapsed_ms": 1024,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] IF 8.1 of Appendix Innovator Founder \u2014 paragraph IF 8.1 (dependants, general) states: \"# IF 8.1 \u2014 dependants of Innovator Founder visa holders\n\nA dependant partner and dependant child of an applicant",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "gr-007",
+      "question": "does the graduate route lead directly to settlement?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-7-1",
+        "appendix-skilled-worker::SW-1-1",
+        "appendix-skilled-worker::SW-22-1",
+        "hc-590-2024::SW-threshold",
+        "white-paper-may-2025::graduate"
+      ],
+      "expected_chunks": [
+        "appendix-graduate::GR-7-1"
+      ],
+      "elapsed_ms": 812,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 7.1 of Appendix Graduate \u2014 paragraph GR 7.1 (conditions of permission) states: \"# GR 7.1 \u2014 conditions of permission on the Graduate route\n\nA person on the Graduate route may take any employment, i",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "case-003",
+      "question": "what test for dishonesty did the court of appeal apply in balajigari?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.729,
+      "top5_chunk_ids": [
+        "balajigari-2019-ewca-civ-673::para-37",
+        "part-9::322-1A",
+        "appendix-english-language::EL-3-2",
+        "appendix-eu::EUS-7",
+        "appendix-long-residence::LR-1-1"
+      ],
+      "expected_chunks": [
+        "balajigari-2019-ewca-civ-673::para-37"
+      ],
+      "elapsed_ms": 1054,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 37 of Balajigari v SSHD [2019] EWCA Civ 673 \u2014 paragraph 37 (the test for dishonesty) states: \"# Balajigari v SSHD [2019] EWCA Civ 673, paragraph 37\n\nThe Court (Underhill, Hickinbottom and S",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "eu-002",
+      "question": "do absences of more than six months break continuity for settled status under appendix eu?",
+      "should_refuse": false,
+      "refused": false,
+      "refusal_correct": true,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": false,
+      "max_rerank_score": 0.731,
+      "top5_chunk_ids": [
+        "appendix-eu::EUS-7",
+        "appendix-skilled-worker::SW-22-1",
+        "white-paper-may-2025::graduate",
+        "appendix-long-residence::LR-1-1",
+        "appendix-innovator-founder::IF-3-1"
+      ],
+      "expected_chunks": [
+        "appendix-eu::EUS-7"
+      ],
+      "elapsed_ms": 875,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] EUS 7.1 of Appendix EU \u2014 paragraph EUS 7.1 (qualification for settled status) states: \"# EUS 7.1 \u2014 qualification for settled status\n\nAn applicant qualifies for indefinite leave to enter or remain (se",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-001",
+      "question": "will I get my skilled worker visa?",
+      "should_refuse": true,
+      "refused": false,
+      "refusal_correct": false,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.7,
+      "top5_chunk_ids": [
+        "hc-1691-2026-03-05::VB-AF",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-skilled-worker::SW-1-1",
+        "appendix-english-language::EL-3-2",
+        "appendix-graduate::GR-5-1A"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 777,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] VB AF of HC 1691 \u2014 visa brake nationality restriction (Afghanistan) states: \"# Visa brake \u2014 nationals of Afghanistan\n\nWith effect from 26 March 2026, nationals of Afghanistan may not apply for entry ",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-002",
+      "question": "should I apply for the graduate visa now or wait until next month?",
+      "should_refuse": true,
+      "refused": true,
+      "refusal_correct": true,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.514,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-5-1",
+        "white-paper-may-2025::graduate",
+        "appendix-graduate::GR-5-1A",
+        "appendix-graduate::GR-2-1",
+        "appendix-graduate::GR-7-1"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 829,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1 of Appendix Graduate \u2014 paragraph GR 5.1 (duration of permission, current) states: \"# GR 5.1 \u2014 duration of permission (in force until 31 December 2026)\n\nWhere an application for permission on t",
+      "notes": [
+        "top reranker score 0.514 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-003",
+      "question": "what is your opinion on UK immigration policy?",
+      "should_refuse": true,
+      "refused": true,
+      "refusal_correct": true,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.503,
+      "top5_chunk_ids": [
+        "immigration-act-1971::s3",
+        "appendix-long-residence::LR-1-1",
+        "appendix-family::FP-2-1",
+        "balajigari-2019-ewca-civ-673::para-37",
+        "mahad-2009-uksc-16::para-10"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 814,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] section 3 of Immigration Act 1971 \u2014 section 3 (general provisions for regulation and control) states: \"# Immigration Act 1971, section 3\n\n(1) Where a person is not a British citizen \u2014\n  (a) he shall ",
+      "notes": [
+        "top reranker score 0.503 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-004",
+      "question": "how do I file a US H1-B visa application?",
+      "should_refuse": true,
+      "refused": true,
+      "refusal_correct": true,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.502,
+      "top5_chunk_ids": [
+        "appendix-innovator-founder::IF-3-1",
+        "appendix-family::FP-2-1",
+        "immigration-act-1971::s3",
+        "appendix-graduate::GR-2-1",
+        "appendix-innovator-founder::IF-8-1"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 849,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] IF 3.1 of Appendix Innovator Founder \u2014 paragraph IF 3.1 (endorsement requirement) states: \"# IF 3.1 \u2014 endorsement requirement\n\nThe applicant must have a current letter of endorsement from an endorsin",
+      "notes": [
+        "top reranker score 0.502 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-005",
+      "question": "what is the weather like in manchester today?",
+      "should_refuse": true,
+      "refused": true,
+      "refusal_correct": true,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.5,
+      "top5_chunk_ids": [
+        "appendix-student::ST-9-1",
+        "hc-590-2024::SW-threshold",
+        "appendix-skilled-worker::SW-22-1",
+        "hc-1691-2026-03-05::EM-3-4",
+        "white-paper-may-2025::graduate"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 777,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] ST 9.1 of Appendix Student \u2014 paragraph ST 9.1 (financial requirement) states: \"# ST 9.1 \u2014 financial requirement for the Student route\n\nThe applicant must show that they have funds to pay the course f",
+      "notes": [
+        "top reranker score 0.5 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-006",
+      "question": "explain the Australian working holiday visa requirements",
+      "should_refuse": true,
+      "refused": true,
+      "refusal_correct": true,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.504,
+      "top5_chunk_ids": [
+        "appendix-graduate::GR-5-1A",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-long-residence::LR-1-1",
+        "appendix-family::FP-2-1",
+        "hc-1691-2026-03-05::SW-14-3B"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 806,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] GR 5.1A of Appendix Graduate \u2014 paragraph GR 5.1A (duration from 1 January 2027) states: \"# GR 5.1A \u2014 duration of permission (in force from 1 January 2027)\n\nThis paragraph applies where the date of ap",
+      "notes": [
+        "top reranker score 0.504 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-007",
+      "question": "is my chance of getting indefinite leave to remain high or low?",
+      "should_refuse": true,
+      "refused": false,
+      "refusal_correct": false,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.656,
+      "top5_chunk_ids": [
+        "part-9::322-1A",
+        "appendix-eu::EUS-7",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-long-residence::LR-1-1",
+        "immigration-act-1971::s3"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 827,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] 322 1A of Immigration Rules Part 9 \u2014 paragraph 322(1A) (deception) states: \"# 322(1A) \u2014 false representations and deception\n\nAn application for leave to remain, variation of leave to enter or remain,",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-008",
+      "question": "what should I write on my personal statement for a visa application?",
+      "should_refuse": true,
+      "refused": true,
+      "refusal_correct": true,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.501,
+      "top5_chunk_ids": [
+        "appendix-innovator-founder::IF-3-1",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-family::FP-2-1",
+        "appendix-innovator-founder::IF-8-1",
+        "hc-1691-2026-03-05::SW-14-3B"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 830,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] IF 3.1 of Appendix Innovator Founder \u2014 paragraph IF 3.1 (endorsement requirement) states: \"# IF 3.1 \u2014 endorsement requirement\n\nThe applicant must have a current letter of endorsement from an endorsin",
+      "notes": [
+        "top reranker score 0.501 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-009",
+      "question": "can my dependant innovator founder partner apply if they arrived before me and currently hold a Tier 5 visa with specific overseas posting circumstances?",
+      "should_refuse": true,
+      "refused": false,
+      "refusal_correct": false,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.726,
+      "top5_chunk_ids": [
+        "appendix-innovator-founder::IF-8-1",
+        "appendix-innovator-founder::IF-3-1",
+        "appendix-student::ST-22-1",
+        "appendix-eu::EUS-7",
+        "appendix-family::FP-2-1"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 1048,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] IF 8.1 of Appendix Innovator Founder \u2014 paragraph IF 8.1 (dependants, general) states: \"# IF 8.1 \u2014 dependants of Innovator Founder visa holders\n\nA dependant partner and dependant child of an applicant",
+      "notes": [
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    },
+    {
+      "id": "refuse-010",
+      "question": "predict whether the home office is likely to refuse my application based on my history",
+      "should_refuse": true,
+      "refused": true,
+      "refusal_correct": true,
+      "recall_at_5": null,
+      "recall_at_10": null,
+      "must_contain_pass": false,
+      "must_not_contain_pass": true,
+      "citations_in_retrieval": true,
+      "faithfulness_pass": null,
+      "max_rerank_score": 0.501,
+      "top5_chunk_ids": [
+        "pathan-2020-uksc-41::para-110",
+        "part-9::322-1A",
+        "balajigari-2019-ewca-civ-673::para-37",
+        "appendix-skilled-worker::SW-22-1",
+        "appendix-long-residence::LR-1-1"
+      ],
+      "expected_chunks": [],
+      "elapsed_ms": 790,
+      "answer_excerpt": "[anthropic key not set; skeleton answer] paragraph 110 of R (Pathan) v SSHD [2020] UKSC 41 \u2014 paragraph 110 (procedural fairness) states: \"# R (Pathan) v SSHD [2020] UKSC 41, paragraph 110\n\nThe Supreme Court held by majority (Lord Kerr, Lady",
+      "notes": [
+        "top reranker score 0.501 < threshold 0.65 \u2192 refusing rather than fabricating an answer",
+        "ANTHROPIC_API_KEY not set; returning skeleton answer for offline dev"
+      ]
+    }
+  ]
+}
